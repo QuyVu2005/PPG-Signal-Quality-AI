@@ -1,10 +1,8 @@
 # Đồng hồ sức khỏe | Phân loại nhiễu tín hiệu PPG
 
-**Vũ Ngọc Quý · 23DT4 · Đại học Bách khoa Đà Nẵng**
+Khi cổ tay di chuyển, tín hiệu quang học trên đồng hồ có thể bị nhiễu.
 
-Khi cổ tay di chuyển, tín hiệu quang học trên đồng hồ có thể bị nhiễu. Liệu một mạng nhỏ có thể phân biệt hai mức nhiễu trước bước ước tính nhịp tim?
-
-Đây là bản thử nghiệm viết lại cho portfolio cá nhân, tập trung vào xử lý tín hiệu và đánh giá mô hình. Dữ liệu là sóng sin cộng nhiễu, không chứa bản ghi người đeo. Thử nghiệm chưa đánh giá khả năng phát hiện bất thường sức khỏe hay đo SpO₂.
+Dữ liệu là sóng sin cộng nhiễu, không chứa bản ghi người đeo. Thử nghiệm chưa đánh giá khả năng phát hiện bất thường sức khỏe hay đo SpO₂.
 
 ![Tín hiệu mô phỏng và đường học](examples/overview.png)
 
